@@ -85,6 +85,14 @@ const resources = [
   // ========== AI / 机器学习 ==========
   {
     category: 'ai',
+    name: 'BotsTest',
+    desc: '机器人与具身智能学习资料导航，可按任务查找模型、数据集和评测基准。',
+    url: 'https://botstest.com/',
+    tags: ['具身智能', '机器人', '学习路线'],
+    favicon: 'https://botstest.com/static/brand/botstest-48.1aa6fe58e828.png',
+  },
+  {
+    category: 'ai',
     name: 'Hugging Face',
     desc: '全球最大的 AI 模型开源社区，汇集了数十万个预训练模型和数据集，是 NLP 和生成式 AI 的核心平台。',
     url: 'https://huggingface.co',
